@@ -1,11 +1,11 @@
-FROM alpine:3.24.1
+FROM alpine:3.25.0
 
-ENV CLAM_VERSION=1.4.6-r0
+ENV CLAM_VERSION=1.4.7-r0
 
 WORKDIR /clam
 
 # Add community repository for ClamAV
-RUN echo "http://dl-cdn.alpinelinux.org/alpine/v3.24/community" >> /etc/apk/repositories
+RUN echo "http://dl-cdn.alpinelinux.org/alpine/v3.25/community" >> /etc/apk/repositories
 
 RUN apk update && apk upgrade --no-cache
 
